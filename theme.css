@@ -1,0 +1,38 @@
+ :root{
+
+
+    /*bg colors */
+  --bg-primary-color: rgb(29, 29, 29);
+  --bg-secondary-color: rgb(34, 34, 34);
+  --bg-active-color: rgb(233, 233, 233);
+  --bg-danger-color: rgb(200, 50, 50);
+  --bg-success-color: rgb(50, 200, 62);
+  --bg-food-color: orange;
+
+  
+  /* text colors*/
+  --text-primary-color: rgb(237, 237, 237);
+  --text-secondary-color: rgb(200, 200, 200);
+  --text-tertiary-color: rgb(150, 150, 150);
+  --text-active-color: rgb(24, 24, 24);
+
+   /* spacing */
+   --space-xs: 4px;
+   --space-sm: 8px;
+   --space-md: 16px;
+   --space-lg: 24px;
+   --space-xl: 32px;
+   --space-2xl:40px;
+   --space-3xl: 48px;
+
+   /* border color*/
+   --border-primary-color:white;
+
+   /* border radius*/
+  --border-radius-sm: 0.2rem;
+  --border-radius-md: 0.25rem;
+  --border-radius-lg: 0.3rem;
+  --border-radius-xl: 0.4rem;
+  --border-radius-2xl: 0.5rem;
+
+ }
